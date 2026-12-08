@@ -90,7 +90,7 @@ For POST /api/employees and PUT /api/employees/{id}, send JSON such as:
 ## 8. Screenshots
 
 ### Dashboard
-<img src="screenshots/dashboard.png" width="800">
+<img width="1877" height="877" alt="image 3" src="https://github.com/user-attachments/assets/43d21d8b-2e3d-4cda-bb7b-e12303dc7eec" />
 
 ### Employee Records
 <img src="screenshots/employee-records.png" width="800">
@@ -99,7 +99,7 @@ For POST /api/employees and PUT /api/employees/{id}, send JSON such as:
 <img src="screenshots/add-employee.png" width="800">
 
 ### Employee Reports
-<img src="screenshots/employee-reports.png" width="800">
+<img width="1917" height="910" alt="image 1" src="https://github.com/user-attachments/assets/83026bd7-dba0-4ad0-b0c8-f407207e2b71" />
 
 ### 9. Live Demo
 Deployment platform: Railway
