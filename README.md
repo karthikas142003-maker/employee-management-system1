@@ -96,7 +96,7 @@ For POST /api/employees and PUT /api/employees/{id}, send JSON such as:
 
 ### 9. Live Demo
 Deployment platform: Railway
-Live application: ADD_YOUR_RAILWAY_PUBLIC_URL_HERE
+Live application: https://employee-management-system1-production.up.railway.app/
 
 If the project is not deployed, replace this section with Not deployed yet until a public URL is available.
 ### 10. Author Details
