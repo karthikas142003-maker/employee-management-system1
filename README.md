@@ -90,16 +90,16 @@ For POST /api/employees and PUT /api/employees/{id}, send JSON such as:
 ## 8. Screenshots
 
 ### Dashboard
-![Dashboard](./screenshots/dashboard.png)
+<img src="screenshots/dashboard.png" width="800">
 
 ### Employee Records
-![Employee Records](./screenshots/employee-records.png)
+<img src="screenshots/employee-records.png" width="800">
 
 ### Add Employee
-![Add Employee](./screenshots/add-employee.png)
+<img src="screenshots/add-employee.png" width="800">
 
 ### Employee Reports
-![Employee Reports](./screenshots/employee-reports.png)
+<img src="screenshots/employee-reports.png" width="800">
 
 ### 9. Live Demo
 Deployment platform: Railway
